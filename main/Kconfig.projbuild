@@ -1,0 +1,23 @@
+menu "P4 EtherNet/IP"
+    config P4_STATIC
+        bool "Use static IPv4 instead of DHCP"
+        default n
+    if P4_STATIC
+        config P4_ADDRESS
+            string "Address"
+            default "192.168.10.50"
+        config P4_MASK
+            string "Netmask"
+            default "255.255.255.0"
+        config P4_GATEWAY
+            string "Gateway"
+            default "192.168.10.1"
+    endif
+
+    config OPENER_IO_TICK_1MS
+        bool "Use a 1 ms OpENer I/O timer (experimental)"
+        default n
+        help
+          Select a 1 ms scheduler tick to allow shorter RPI requests.
+          The default scheduler tick is 10 ms. Actual timing depends on hardware and load.
+endmenu

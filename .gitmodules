@@ -1,0 +1,3 @@
+[submodule "upstream/OpENer"]
+	path = upstream/OpENer
+	url = https://github.com/EIPStackGroup/OpENer.git

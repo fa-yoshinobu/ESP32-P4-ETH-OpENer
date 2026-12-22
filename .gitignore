@@ -1,0 +1,10 @@
+.sdk/
+build*/
+sdkconfig
+sdkconfig.old
+*.log
+bin/
+obj/
+__pycache__/
+managed_components/
+build-virtual.exe
